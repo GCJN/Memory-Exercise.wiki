@@ -6,5 +6,5 @@
 
 ### Installation Environment
 
-* Requires Android 5.0+ smartphone
+* Requires Android OS
 * You can download the application and you do not need to download other APIs and programs.
