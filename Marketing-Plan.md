@@ -5,9 +5,12 @@
 ## **SWOT**
 ![swotexer](https://user-images.githubusercontent.com/23079095/41202240-113f0886-6d01-11e8-8845-2b3fe2923fbb.PNG)
 ## **STP**
-![seg](https://user-images.githubusercontent.com/23079095/41202128-d1c4abe4-6cff-11e8-8897-4403106b5cb5.PNG)
-![po](https://user-images.githubusercontent.com/23079095/41202151-0e4f974a-6d00-11e8-9b02-d519fa07e0e2.PNG)
+![segex](https://user-images.githubusercontent.com/23079095/41202277-92937318-6d01-11e8-81ec-68c32747431c.PNG)
+![poex](https://user-images.githubusercontent.com/23079095/41202279-9524872a-6d01-11e8-9750-32780192b82b.PNG)
 ## **Expected Revenue**
-![ex](https://user-images.githubusercontent.com/23079095/41202190-6696d5ee-6d00-11e8-81bb-59e21a044261.PNG)
-<br/>
-![ex2](https://user-images.githubusercontent.com/23079095/41202229-d202b76c-6d00-11e8-804e-67fb659b1c13.PNG)
+![exex](https://user-images.githubusercontent.com/23079095/41202281-973f0404-6d01-11e8-9204-8842c2789211.PNG)
+![reex](https://user-images.githubusercontent.com/23079095/41202284-9abd9ff0-6d01-11e8-97cd-248e990705b8.PNG)
+
+
+
+
