@@ -24,3 +24,7 @@ Memory Exercise is a project to improve short-term memory as part of the Memorad
 
 
 Memory Exercise runs on the Android OS and is written in JAVA and XML.
+
+
+### View Exercise Demo Click
+[![Video Label](http://img.youtube.com/vi/jTyfK4PrWaM/0.jpg)](https://youtu.be/jTyfK4PrWaM?t=0s)
