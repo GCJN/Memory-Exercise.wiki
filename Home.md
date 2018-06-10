@@ -28,3 +28,16 @@ Memory Exercise runs on the Android OS and is written in JAVA and XML.
 
 ### View Exercise Demo Click
 [![Video Label](http://img.youtube.com/vi/jTyfK4PrWaM/0.jpg)](https://youtu.be/jTyfK4PrWaM?t=0s)
+
+
+***
+## Member Information
+* 박재성 
+     * Email : tmakdlfwotjd@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/pjs3065
+* 이상원 
+     * Email : yohan5050@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/yohan5050
+* 장재나
+     * Email : jaena96@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/Jaena
